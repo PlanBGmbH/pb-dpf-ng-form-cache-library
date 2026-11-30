@@ -50,7 +50,7 @@
 		"@angular/build": "^22.3.0",
 		"@angular/cli": "^22.3.0",
 		"@angular/compiler-cli": "^22.3.0",
-		"@commitlint/cli": "^19.8.1",
+		"@commitlint/cli": "^21.2.4",
 		"@commitlint/config-conventional": "^19.8.1",
 		"@types/jasmine": "~7.0.0",
 		"angular-eslint": "22.3.0",
