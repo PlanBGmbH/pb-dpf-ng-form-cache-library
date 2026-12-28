@@ -58,7 +58,7 @@
 		"commit-and-tag-version": "^13.6.0",
 		"eslint": "^10.17.0",
 		"eslint-config-prettier": "^10.1.9",
-		"eslint-plugin-prettier": "^5.4.1",
+		"eslint-plugin-prettier": "^5.5.7",
 		"husky": "^9.1.7",
 		"jasmine-core": "~7.0.2",
 		"karma": "~6.4.0",
